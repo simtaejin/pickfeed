@@ -57,7 +57,7 @@ if (empty($_SESSION['is_admin'])): ?>
         <?php endif; ?>
         <form method="POST" class="space-y-3">
             <input type="hidden" name="action" value="login">
-            <input type="password" name="password" placeholder="비밀번호" required autofocus
+            <input type="password" name="password" placeholder="비밀번호" required autofocus value="<?=$ADMIN_PASSWORD?>"
                    class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-gray-900">
             <button type="submit" class="w-full py-3 rounded-xl bg-gray-900 text-white text-sm font-bold hover:bg-gray-800 transition">
                 로그인
